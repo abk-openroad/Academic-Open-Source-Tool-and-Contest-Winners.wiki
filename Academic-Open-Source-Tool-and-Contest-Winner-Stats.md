@@ -8,7 +8,7 @@ By summarizing several primary physical design contests (ICCAD, DAC, ISPD). We c
 ***
 As we could observe, the geometric center of physical design is moving from US to Asia.
 ## 
-![](https://github.com/The-OpenROAD-Project/Academic-Open-Source-Tool-and-Contest-Winners/blob/master/Winner_b4_2010_1.PNG)
+![](https://github.com/The-OpenROAD-Project/Academic-Open-Source-Tool-and-Contest-Winners/blob/master/Winner_b4_2010.PNG)
 ![](https://github.com/The-OpenROAD-Project/Academic-Open-Source-Tool-and-Contest-Winners/blob/master/winner_after_2010_06052019.png)
 
 ### 
