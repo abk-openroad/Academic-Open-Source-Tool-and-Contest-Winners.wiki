@@ -1,6 +1,6 @@
 Welcome to the Academic-Open-Source-Tool-and-Contest-Winners wiki.
 
-Update (June 21 2019):
+- Update (June 21 2019):
     Thanks to [Professor Tsung-Wei, Huang](https://github.com/tsung-wei-huang)'s data of Open-Source tools, we've updated [our statistics](https://docs.google.com/spreadsheets/d/1ZZdQCFLG26Z4d0GzRiaCAGMgwGFi9UeB4SB-kEdGe9Q/edit#gid=705913994).
     
 ***
