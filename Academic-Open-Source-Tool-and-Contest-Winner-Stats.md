@@ -1,7 +1,7 @@
 Welcome to the Academic-Open-Source-Tool-and-Contest-Winners wiki.
 
 Update (June 21 2019):
-    Thanks to [Professor Tsung-Wei, Huang](https://github.com/tsung-wei-huang)'s data of Open-Source tools, we've updated [our statistics](https://docs.google.com/spreadsheets/d/1ZZdQCFLG26Z4d0GzRiaCAGMgwGFi9UeB4SB-kEdGe9Q/edit#gid=705913994)
+    Thanks to [Professor Tsung-Wei, Huang](https://github.com/tsung-wei-huang)'s data of Open-Source tools, we've updated [our statistics](https://docs.google.com/spreadsheets/d/1ZZdQCFLG26Z4d0GzRiaCAGMgwGFi9UeB4SB-kEdGe9Q/edit#gid=705913994).
     
 ***
 By summarizing several primary physical design contests (ICCAD, DAC, ISPD). We concluded with the atlas of academic contest winners and developed open source tools (RTL-to-GDS) in this graph below:
