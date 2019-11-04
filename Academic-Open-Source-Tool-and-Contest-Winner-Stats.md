@@ -1,6 +1,8 @@
 Welcome to the Academic-Open-Source-Tool-and-Contest-Winners wiki.
 
-- Last update: September 2019.  Information collected in [our statistics](https://docs.google.com/spreadsheets/d/1ZZdQCFLG26Z4d0GzRiaCAGMgwGFi9UeB4SB-kEdGe9Q/edit#gid=476439736) incorporates data received June 2019 from [Professor Tsung-Wei Huang](https://github.com/tsung-wei-huang).
+- Update: November 2019. Added CAD contests results.
+
+- Update: September 2019.  Information collected in [our statistics](https://docs.google.com/spreadsheets/d/1ZZdQCFLG26Z4d0GzRiaCAGMgwGFi9UeB4SB-kEdGe9Q/edit#gid=476439736) incorporates data received June 2019 from [Professor Tsung-Wei Huang](https://github.com/tsung-wei-huang).
     
 ***
 After also summarizing historical data for several primary IC physical design contests (ICCAD, DAC, ISPD), we obtained the atlas of academic contest winners and developed open source tools (RTL-to-GDS) in this graph below:
