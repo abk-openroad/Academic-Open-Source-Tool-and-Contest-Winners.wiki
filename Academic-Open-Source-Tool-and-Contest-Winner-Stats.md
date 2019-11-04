@@ -7,7 +7,7 @@ Welcome to the Academic-Open-Source-Tool-and-Contest-Winners wiki.
 ***
 After also summarizing historical data for several primary IC physical design contests (ICCAD, DAC, ISPD), we obtained the atlas of academic contest winners and developed open source tools (RTL-to-GDS) in this graph below:
 ## 
-![](https://github.com/The-OpenROAD-Project/Academic-Open-Source-Tool-and-Contest-Winners/blob/master/Atlas.PNG)
+![](https://github.com/The-OpenROAD-Project/Academic-Open-Source-Tool-and-Contest-Winners/blob/master/Altas.PNG)
 ***
 A clear takeaway is that the geometric center of IC physical design academic research has moved from the U.S. to Asia.
 ## 
